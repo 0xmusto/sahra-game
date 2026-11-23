@@ -1,12 +1,12 @@
-import CreateRoomButton from "@/features/rooms/components/create_room/CreateRoomButton";
-import CreateRoomForm from "@/features/rooms/components/create_room/CreateRoomForm";
-import CreateRoomHeader from "@/features/rooms/components/create_room/CreateRoomHeader";
-import CreateRoomTitle from "@/features/rooms/components/create_room/CreateRoomTitle";
+import CreateRoomButton from "@/features/rooms/components/create/CreateRoomButton";
+import CreateRoomForm from "@/features/rooms/components/create/CreateRoomForm";
+import CreateRoomHeader from "@/features/rooms/components/create/CreateRoomHeader";
+import CreateRoomTitle from "@/features/rooms/components/create/CreateRoomTitle";
 import { useState } from "react";
 import { ScrollView } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import CreateRoomCategories from "../components/create_room/CreateRoomCategories";
-import CreateRoomJoiningCode from "../components/create_room/CreateRoomJoiningCode";
+import CreateRoomCategories from "../components/create/CreateRoomCategories";
+import CreateRoomJoiningCode from "../components/create/CreateRoomJoiningCode";
 
 export default function CreateRoom() {
   const [roomName, setRoomName] = useState("");
