@@ -11,24 +11,40 @@ import {
 const playerCounts = [4, 6, 8];
 
 type CreateRoomFormProps = {
+  playerName: string;
   roomName: string;
   playerCount: number;
   isPrivate: boolean;
+  onPlayerNameChange: React.Dispatch<React.SetStateAction<string>>;
   onRoomNameChange: React.Dispatch<React.SetStateAction<string>>;
   onPlayerCountChange: React.Dispatch<React.SetStateAction<number>>;
   onPrivateChange: React.Dispatch<React.SetStateAction<boolean>>;
 };
 
 export default function CreateRoomForm({
+  playerName,
   roomName,
   playerCount,
   isPrivate,
+  onPlayerNameChange,
   onRoomNameChange,
   onPlayerCountChange,
   onPrivateChange,
 }: CreateRoomFormProps) {
   return (
     <View className="mt-8 rounded-[28px] border border-[#3B2428] bg-[#F8E8D2] p-5">
+      <Text className="mb-3 font-semibold text-[#3B2428]">Your name</Text>
+      <TextInput
+        accessibilityLabel="Your name"
+        autoCapitalize="words"
+        className="mb-5 rounded-2xl border border-[#3B2428]/30 bg-white/45 px-4 py-4 text-base text-[#3B2428]"
+        maxLength={24}
+        onChangeText={onPlayerNameChange}
+        placeholder="Enter your name"
+        placeholderTextColor="#8B6B64"
+        returnKeyType="done"
+        value={playerName}
+      />
       <Text className="mb-3 font-semibold text-[#3B2428]">Room name</Text>
       <TextInput
         accessibilityLabel="Room name"

@@ -1,10 +1,5 @@
-import { View, Text } from 'react-native'
-import React from 'react'
+import JoinRoom from "@/features/rooms/screens/JoinRoom";
 
 export default function JoinRoomRoute() {
-  return (
-    <View>
-      <Text>JoinRoomRoute</Text>
-    </View>
-  )
+  return <JoinRoom />;
 }

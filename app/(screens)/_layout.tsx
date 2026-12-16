@@ -6,6 +6,7 @@ export default function ScreensLayout() {
       <Stack.Screen name="game" options={{ headerShown: false }} />
       <Stack.Screen name="create" options={{ headerShown: false }} />
       <Stack.Screen name="join" options={{ headerShown: false }} />
+      <Stack.Screen name="waiting" options={{ headerShown: false }} />
     </Stack>
   );
 }
